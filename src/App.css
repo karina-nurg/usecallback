@@ -1,0 +1,131 @@
+.app {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+  text-align: left;
+}
+
+.app h1 {
+  text-align: center;
+  margin-top: 0;
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.btn {
+  font: inherit;
+  font-size: 15px;
+  padding: 8px 16px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 120ms, border-color 120ms, color 120ms;
+}
+
+.btn:hover {
+  border-color: var(--accent-border);
+  color: var(--text-h);
+}
+
+.btn-active {
+  background: var(--accent-bg);
+  border-color: var(--accent-border);
+  color: var(--text-h);
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.user-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg);
+  box-shadow: var(--shadow);
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.user-name {
+  color: var(--text-h);
+  font-weight: 500;
+}
+
+.user-email {
+  font-size: 14px;
+  color: var(--text);
+}
+
+.user-city {
+  font-size: 13px;
+  color: var(--text);
+  margin-top: 2px;
+}
+
+.fav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font: inherit;
+  font-size: 14px;
+  padding: 8px 14px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 120ms, color 120ms, border-color 120ms, transform 120ms;
+}
+
+.fav-btn:hover {
+  border-color: var(--accent-border);
+  color: var(--text-h);
+}
+
+.fav-btn-on {
+  background: var(--accent-bg);
+  border-color: var(--accent-border);
+  color: var(--accent);
+}
+
+.fav-btn:active {
+  transform: scale(0.97);
+}
+
+.fav-icon {
+  font-size: 16px;
+  line-height: 1;
+}
+
+.empty {
+  text-align: center;
+  margin-top: 32px;
+  color: var(--text);
+}
